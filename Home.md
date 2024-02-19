@@ -1,1 +1,1 @@
-Welcome to the test1 wiki!
+![](https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.alamy.es%2Ffoto-hombre-de-poner-una-cara-graciosa-11363615.html&psig=AOvVaw32LOaYloESfJdlsv-wXOoZ&ust=1708415069093000&source=images&cd=vfe&opi=89978449&ved=0CBMQjRxqFwoTCPjmk530toQDFQAAAAAdAAAAABAD)
